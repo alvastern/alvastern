@@ -1,8 +1,8 @@
-## Hi 👋
+# Hi there👋
 
 My name is Alva Stern, and I am studying web development. I already hold a bachelor's degree in informatics with a focus on digital design, but now I want to broaden my skills.
 
-### My interests 🌲
+## My interests 🌲
 - Agriculture & animals 🐑
 - Music 🎸
 - Golf ⛳
