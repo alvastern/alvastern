@@ -1,5 +1,13 @@
-## Hi there 👋
+## Hi 👋
 
+My name is Alva Stern, and I am studying web development. I already hold a bachelor's degree in informatics with a focus on digital design, but now I want to broaden my skills.
+
+### My interests 🌲
+- Agriculture & animals 🐑
+- Music 🎸
+- Golf ⛳
+- Read books 📖
+- Nature 🌳
 <!--
 **alvastern/alvastern** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
